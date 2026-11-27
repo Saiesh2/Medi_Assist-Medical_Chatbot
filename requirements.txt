@@ -1,0 +1,30 @@
+
+# NLP and Embeddings
+sentence-transformers>=6.3.0
+
+# LangChain
+langchain
+langchain-community
+langchain-openai
+langchain-experimental
+
+# Web application
+flask
+
+# PDF processing
+pypdf
+
+# Environment variables
+python-dotenv
+
+# Vector database
+pinecone
+
+# Machine Learning
+numpy>=2.3
+scikit-learn
+scipy
+torch
+torchvision
+
+-e .
